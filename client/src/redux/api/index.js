@@ -47,16 +47,16 @@ export const newpassword = (passwordData) => API.put(`/auth/newpassword`, passwo
 
 
 // USER
-export const getUsers = () => API.get(`/user/get/all`)
-export const getClients = () => API.get(`/user/get/clients`)
-export const getEmployees = () => API.get(`/user/get/employees`)
-export const getEmployeeClients = () => API.get(`/user/get/clients/employee`)
-export const getUser = (userId) => API.get(`/user/get/single/${userId}`)
-export const createClient = (clientData) => API.post(`/user/create/client`, clientData)
-export const createEmployee = (employeeData) => API.post(`/user/create/employee`, employeeData)
-export const updateRole = (userId, role) => API.put(`/user/update-role/${userId}`, { role })
-export const updateUser = (userId, userData) => API.put(`/user/update/${userId}`, userData)
-export const deleteUser = (userId) => API.delete(`/user/delete/${userId}`)
+export const getUsers = () => API.get(`/users/get/all`)
+export const getClients = () => API.get(`/users/get/clients`)
+export const getEmployees = () => API.get(`/users/get/employees`)
+export const getEmployeeClients = () => API.get(`/users/get/clients/employee`)
+export const getUser = (userId) => API.get(`/users/${userId}`)
+export const createClient = (clientData) => API.post(`/users/create/client`, clientData)
+export const createEmployee = (employeeData) => API.post(`/users/create/employee`, employeeData)
+export const updateRole = (userId, role) => API.put(`/users/update-role/${userId}`, { role })
+export const updateUser = (userId, userData) => API.put(`/users/${userId}`, userData)
+export const deleteUser = (userId) => API.delete(`/users/delete/${userId}`)
 
 
 // TASK
